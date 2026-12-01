@@ -45,8 +45,8 @@ public class FileExplorer {
                     break;
 
                 case "cd":
-                    if((partes.length < 1 || partes[1].trim().isEmpty())){
-                        System.out.println("Inofrme o nome da pasta");
+                    if((partes.length < 2 || partes[1].trim().isEmpty())){
+                        System.out.println("Informe o nome da pasta");
                     }else {
                         gerenciador.entrarPasta(partes[1].trim());
                     }
@@ -80,20 +80,33 @@ public class FileExplorer {
                     
                 case "help":
                     System.out.println("Comandos disponíveis:");
-                    System.out.println("pwd   - Mostra o caminho atual");
-                    System.out.println("ls    - Lista arquivos e pastas");
-                    System.out.println("mkdir - Cria uma pasta");
-                    System.out.println("cd    - Entar em pasta");
-                    System.out.println("touch - Criar e escrever em um arquivo");
-                    System.out.println("cat   - Exibe o conteudo de um arquivo");
-                     System.out.println("rm   -  Remover  um arquivo");
-                    System.out.println("exit  - Encerra o programa");
-
-                    break;
-
-                case "exit":
-                    System.out.println("Encerrando File Explorer...");
-                    executando = false;
+                    System.out.println("-----------------------");
+                    System.out.println("pwd");
+                    System.out.println("Mostrar o caminho do diretório atual");
+                     System.out.println("-----------------------");
+                    System.out.println("ls");
+                    System.out.println("Listar arquivos e pastas do diretório atual");
+                     System.out.println("-----------------------");
+                    System.out.println("mkdir -nome_da_pasta");
+                    System.out.println("Criar uma nova pasta");
+                     System.out.println("-----------------------");
+                    System.out.println("cd -nome_da_pasta");
+                    System.out.println("Entrar em uma pasta");
+                     System.out.println("-----------------------");
+                    System.out.println("touch -nome_do_arquivo");
+                    System.out.println("Criar um arquivo e escrever conteúdo");
+                     System.out.println("-----------------------");
+                    System.out.println("cat -Nome_do_arquivo");
+                    System.out.println("Exibir o conteúdo de um arquivo");
+                     System.out.println("-----------------------");
+                    System.out.println("rm    -nome_do_arquivo");
+                    System.out.println("Remover um arquivo");
+                     System.out.println("-----------------------");
+                    System.out.println("help");
+                    System.out.println("Exibir a lista de comandos disponíveis");
+                     System.out.println("-----------------------");
+                    System.out.println("exit ");
+                    System.out.println("Sair do programa");
                     break;
 
                 default:
